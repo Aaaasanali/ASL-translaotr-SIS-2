@@ -1,0 +1,325 @@
+{
+  "dataset": "/content/data/ASL_Alphabet_Dataset/asl_alphabet_train",
+  "output": "/content/asl-translator/models/mobilenet_v3_small.pt",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z",
+    "del",
+    "nothing",
+    "space"
+  ],
+  "architecture": "mobilenet_v3_small",
+  "pretrained": true,
+  "trainable_parameters": 1547581,
+  "best_val_accuracy": 0.993,
+  "test": {
+    "accuracy": 0.9932,
+    "total": 33462,
+    "per_class": [
+      {
+        "class": "A",
+        "accuracy": 0.9855,
+        "count": 1240
+      },
+      {
+        "class": "B",
+        "accuracy": 0.9984,
+        "count": 1241
+      },
+      {
+        "class": "C",
+        "accuracy": 0.9974,
+        "count": 1159
+      },
+      {
+        "class": "D",
+        "accuracy": 0.9862,
+        "count": 1158
+      },
+      {
+        "class": "E",
+        "accuracy": 0.9883,
+        "count": 1109
+      },
+      {
+        "class": "F",
+        "accuracy": 0.995,
+        "count": 1192
+      },
+      {
+        "class": "G",
+        "accuracy": 0.9924,
+        "count": 1180
+      },
+      {
+        "class": "H",
+        "accuracy": 0.9992,
+        "count": 1241
+      },
+      {
+        "class": "I",
+        "accuracy": 0.9932,
+        "count": 1183
+      },
+      {
+        "class": "J",
+        "accuracy": 0.9964,
+        "count": 1096
+      },
+      {
+        "class": "K",
+        "accuracy": 0.9922,
+        "count": 1153
+      },
+      {
+        "class": "L",
+        "accuracy": 0.9957,
+        "count": 1155
+      },
+      {
+        "class": "M",
+        "accuracy": 0.958,
+        "count": 1237
+      },
+      {
+        "class": "N",
+        "accuracy": 0.9959,
+        "count": 1228
+      },
+      {
+        "class": "O",
+        "accuracy": 0.9983,
+        "count": 1198
+      },
+      {
+        "class": "P",
+        "accuracy": 1.0,
+        "count": 1142
+      },
+      {
+        "class": "Q",
+        "accuracy": 1.0,
+        "count": 1224
+      },
+      {
+        "class": "R",
+        "accuracy": 0.9983,
+        "count": 1207
+      },
+      {
+        "class": "S",
+        "accuracy": 0.9861,
+        "count": 1226
+      },
+      {
+        "class": "T",
+        "accuracy": 0.9968,
+        "count": 1231
+      },
+      {
+        "class": "U",
+        "accuracy": 0.9959,
+        "count": 1222
+      },
+      {
+        "class": "V",
+        "accuracy": 0.9983,
+        "count": 1156
+      },
+      {
+        "class": "W",
+        "accuracy": 0.9856,
+        "count": 1177
+      },
+      {
+        "class": "X",
+        "accuracy": 0.9976,
+        "count": 1254
+      },
+      {
+        "class": "Y",
+        "accuracy": 0.9968,
+        "count": 1244
+      },
+      {
+        "class": "Z",
+        "accuracy": 0.9848,
+        "count": 1052
+      },
+      {
+        "class": "del",
+        "accuracy": 0.9981,
+        "count": 1051
+      },
+      {
+        "class": "nothing",
+        "accuracy": 0.9935,
+        "count": 462
+      },
+      {
+        "class": "space",
+        "accuracy": 1.0,
+        "count": 1044
+      }
+    ],
+    "top_mistakes": [
+      {
+        "true": "M",
+        "predicted": "N",
+        "count": 45
+      },
+      {
+        "true": "Z",
+        "predicted": "R",
+        "count": 14
+      },
+      {
+        "true": "E",
+        "predicted": "B",
+        "count": 6
+      },
+      {
+        "true": "W",
+        "predicted": "X",
+        "count": 6
+      },
+      {
+        "true": "S",
+        "predicted": "T",
+        "count": 6
+      },
+      {
+        "true": "S",
+        "predicted": "O",
+        "count": 5
+      },
+      {
+        "true": "G",
+        "predicted": "H",
+        "count": 5
+      },
+      {
+        "true": "D",
+        "predicted": "C",
+        "count": 5
+      },
+      {
+        "true": "A",
+        "predicted": "Y",
+        "count": 5
+      },
+      {
+        "true": "W",
+        "predicted": "V",
+        "count": 5
+      },
+      {
+        "true": "D",
+        "predicted": "E",
+        "count": 4
+      },
+      {
+        "true": "D",
+        "predicted": "X",
+        "count": 4
+      },
+      {
+        "true": "E",
+        "predicted": "S",
+        "count": 4
+      },
+      {
+        "true": "A",
+        "predicted": "X",
+        "count": 4
+      },
+      {
+        "true": "W",
+        "predicted": "B",
+        "count": 4
+      }
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2332,
+      "train_accuracy": 0.927,
+      "val_loss": 0.0806,
+      "val_accuracy": 0.9738
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0829,
+      "train_accuracy": 0.9737,
+      "val_loss": 0.0457,
+      "val_accuracy": 0.9851
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0611,
+      "train_accuracy": 0.981,
+      "val_loss": 0.0342,
+      "val_accuracy": 0.9893
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0549,
+      "train_accuracy": 0.9836,
+      "val_loss": 0.0411,
+      "val_accuracy": 0.9871
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0448,
+      "train_accuracy": 0.9868,
+      "val_loss": 0.0343,
+      "val_accuracy": 0.9895
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0406,
+      "train_accuracy": 0.988,
+      "val_loss": 0.0544,
+      "val_accuracy": 0.984
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0411,
+      "train_accuracy": 0.9881,
+      "val_loss": 0.0237,
+      "val_accuracy": 0.993
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.034,
+      "train_accuracy": 0.9902,
+      "val_loss": 0.0363,
+      "val_accuracy": 0.989
+    }
+  ]
+}
